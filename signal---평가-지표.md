@@ -1,6 +1,6 @@
 ### in an empty prompt
 
-1. ctrl-C : 새 프롬프트 나옴 (쉘 종료 X)
+1. ctrl-C : 새 프롬프트 나옴
 2. ctrl-D : exit 출력 후 쉘 종료됨
 3. ctrl-\ : 아무것도 실행되지 않음
 
