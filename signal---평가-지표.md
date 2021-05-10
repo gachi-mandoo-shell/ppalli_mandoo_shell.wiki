@@ -19,3 +19,7 @@
 1. ctrl-C : 입력을 기다리던 줄에서 `^C` 출력되고(개행) 새 프롬프트 나옴
 2. ctrl-D : 입력을 기다리던 줄이 사라지고 바로 새 프롬프트 나옴
 3. ctrl-\ : 입력을 기다리던 줄에서 `^\Quit: 3` 출력되고(개행) 새 프롬프트 나옴
+
+---
+
+Repeat multiple times with different commands
