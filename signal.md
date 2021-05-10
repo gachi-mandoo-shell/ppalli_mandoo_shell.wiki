@@ -8,3 +8,30 @@ Ctrl + C (^ C)는 "중단"을 의미합니다. 즉, 수행중인 작업을 중�
 
 ---
 
+[hidaehyunlee - minishell Signal](https://velog.io/@hidaehyunlee/minishell-3.-시그널Signal-처리하기)
+
+### ctrl+C (2, SIGINT)
+
+키보드로부터 오는 인터럽트 시그널
+
+실행을 중지하고 프로세스를 종료시킨다.
+
+프롬프트를 다시 띄우게 된다.
+
+### ctrl+\ (3, SIGQUIT)
+
+키보드로부터 오는 인터럽트 시그널
+
+실행을 중지하고 프로세스를 종료시킨 뒤 코어 덤프(core dump).
+
+코어 덤프(core dump)는 프로그램이 비정상적으로 종료되었을 때 작정 중이던 메모리 상태를 기록한 파일이다.
+
+### ctrl+D (15, SIGTERM)
+
+Terminate의 약자로 프로세스를 정상 종료 시킴.
+
+standard input 에 EOF(End Of File)를 등록한다. 쉘에 더 이상 명령을 입력하지 않겠다는 뜻.
+
+즉, 프로세스 할 일 다 마치고 터미널 종료 시킴.
+
+kill 명령의 기본 시그널
